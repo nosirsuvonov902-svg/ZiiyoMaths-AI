@@ -1,7 +1,19 @@
-# ZiiyoMaths-AI
+# Ziiyo Maths AI
 
-Premium, cross-platform AI mathematics learning platform for Android and Windows.
+A premium mathematics learning app for Android and Windows, built with Flutter.
 
-## Status
+## Features in development
+- AI mathematics solver
+- Scientific calculator
+- 19-variant solutions
+- 37 mathematics lessons
+- Interactive tests
+- Function graphing
+- 15-language interface
+- Light, dark, and system themes
 
-The repository is initialized and ready for the Flutter application implementation.
+## Run
+```bash
+flutter pub get
+flutter run
+```
